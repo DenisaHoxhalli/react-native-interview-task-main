@@ -1,5 +1,55 @@
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
+# React Native Product Listing App
+
+Interview task for FLEX BUSINESS SOLUTIONS.
+
+This app follows the provided Figma design and includes:
+- Product listing
+- Search functionality
+- Filtering by brand and category
+
+
+The app is built using **React Native CLI**.
+
+
+## Features
+
+- Product list screen following the Figma design
+- Search products by name using the search bar
+- Filter products by brand and category
+- Clean and responsive UI
+- Optimized FlatList rendering
+
+
+## Screenshots
+
+| Login | Forgot Password |
+|------|----------------|
+| ![](./screenshots/LoginScreen.jpeg) | ![](./screenshots/ForgotPassScreen.jpeg) |
+
+| Confirmation | Product List |
+|-------------|--------------|
+| ![](./screenshots/ConfSentScreen.jpeg) | ![](./screenshots/ProductList.jpeg) |
+
+
+| Search | Filter by Brand |
+|--------|-----------------|
+| ![](./screenshots/Search.jpeg) | ![](./screenshots/FilterBrand.jpeg) |
+
+| Filter by Category |
+|-------------------|
+| ![](./screenshots/FilterCategory.jpeg) |
+
+
+## Features
+
+- Product list screen following Figma design
+- Search products by name using search bar
+- Filter products by brand and category
+- Responsive UI for different screen sizes
+
+
 # Getting Started
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
@@ -95,3 +145,29 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+## How might you make this app more secure?
+
+- Store sensitive data using secure storage (Keychain / Android Keystore)
+- Use HTTPS for all network requests
+- Implement authentication and authorization
+- Validate and sanitize all API responses
+- Protect sensitive screens using navigation guards
+
+## How would you make this solution scale to millions of records?
+
+- Implement server-side pagination
+- Perform searching and filtering on the backend
+- Use debounced search requests
+- Cache data using tools like React Query
+- Optimize FlatList rendering performance
+
+## What else would you have liked to improve given more time?
+
+- Add unit and integration tests
+- Improve error handling and loading states
+- Add animations and transitions
+- Implement offline support
+- Improve accessibility (a11y)
+
